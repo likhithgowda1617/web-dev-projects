@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swadeshi Asthra | Indian Defence Command-Center &amp; Indigenisation Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" aria-label="Primary Navigation">
+            <div class="logo">
+                <span class="logo-emblem" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2L4 5.5v6.2c0 5.1 3.4 9.6 8 10.8 4.6-1.2 8-5.7 8-10.8V5.5L12 2z"/>
+                        <circle cx="12" cy="11.5" r="3"/>
+                        <path d="M12 6.5v2M12 14.5v2M7 11.5h2M15 11.5h2"/>
+                    </svg>
+                </span>
+                <div class="logo-text">
+                    <span class="logo-primary">Swadeshi</span><span class="logo-accent">Asthra</span>
+                    <small class="logo-sub">ATMANIRBHAR COMMAND</small>
+                </div>
+            </div>
+
+            <p class="menu-title">COMMAND DECK</p>
+
+            <nav>
+                <a href="#" class="nav-link active" data-page="dashboard" title="Dashboard" aria-label="Dashboard">
+                    <span class="nav-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="7" height="9" rx="1"/>
+                            <rect x="14" y="3" width="7" height="5" rx="1"/>
+                            <rect x="14" y="12" width="7" height="9" rx="1"/>
+                            <rect x="3" y="16" width="7" height="5" rx="1"/>
+                        </svg>
+                    </span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="#" class="nav-link" data-page="small-arms" title="Small Arms" aria-label="Small Arms">
+                    <span class="nav-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="8"/>
+                            <circle cx="12" cy="12" r="2.5"/>
+                            <path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>
+                        </svg>
+                    </span>
+                    <span class="nav-label">Small Arms</span>
+                </a>
+                <a href="#" class="nav-link" data-page="armoured" title="Armoured Vehicles" aria-label="Armoured Vehicles">
+                    <span class="nav-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 14h18l-2-4H7l-4 4z"/>
+                            <rect x="2" y="14" width="20" height="5" rx="2.5"/>
+                            <path d="M13 10V7h7"/>
+                            <circle cx="6.5" cy="16.5" r="0.8"/>
+                            <circle cx="12" cy="16.5" r="0.8"/>
+                            <circle cx="17.5" cy="16.5" r="0.8"/>
+                        </svg>
+                    </span>
+                    <span class="nav-label">Armoured Vehicles</span>
+                </a>
+                <a href="#" class="nav-link" data-page="missiles" title="Missiles" aria-label="Missiles">
+                    <span class="nav-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.5 3.5c3.5.5 5.5 2.5 6 6-2 3-5.5 6.5-9.5 8.5l-4.5-4.5c2-4 5.5-7.5 8-10z"/>
+                            <path d="M9.5 9.5L5 10l-2 3 4 1"/>
+                            <path d="M14.5 14.5L14 19l-3 2-1-4"/>
+                            <circle cx="15" cy="9" r="1.3"/>
+                        </svg>
+                    </span>
+                    <span class="nav-label">Missiles</span>
+                </a>
+                <a href="#" class="nav-link" data-page="air-defence" title="Air Defence &amp; C-UAS" aria-label="Air Defence and Counter-UAS">
+                    <span class="nav-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            <path d="M12 8v4l2.5 2.5"/>
+                        </svg>
+                    </span>
+                    <span class="nav-label">Air Defence &amp; C-UAS</span>
+                </a>
+                <a href="#" class="nav-link" data-page="indigenous" title="Made in India" aria-label="Made in India">
+                    <span class="nav-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2l2.9 5.8L21 8.8l-4.5 4.4 1.1 6.3L12 16.5l-5.6 3 1.1-6.3L3 8.8l6.1-1L12 2z"/>
+                        </svg>
+                    </span>
+                    <span class="nav-label">Made in India</span>
+                </a>
+                <a href="#" class="nav-link" data-page="imported" title="Imported" aria-label="Imported">
+                    <span class="nav-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="9"/>
+                            <path d="M3 12h18"/>
+                            <path d="M12 3a13 13 0 0 1 0 18a13 13 0 0 1 0-18z"/>
+                        </svg>
+                    </span>
+                    <span class="nav-label">Imported</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="status-pill">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    <span>PUBLIC MoD / DRDO</span>
+                </div>
+                <p>Swadeshi Asthra</p>
+                <small>Indigenisation Command v2.0</small>
+            </div>
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div class="topbar-title-group">
+                    <div class="hud-kicker">SWADESHI ASTHRA // COMMAND INTERFACE</div>
+                    <h2 id="page-title">Dashboard</h2>
+                </div>
+
+                <div class="top-right">
+                    <button type="button" id="topbar-compare-btn" class="topbar-compare-btn" aria-label="Open equipment comparison">
+                        <span class="compare-dot" aria-hidden="true"></span>
+                        <span>Compare</span>
+                        <span id="topbar-compare-count" class="compare-badge">0/3</span>
+                    </button>
+                    <div class="classification-badge" title="Unclassified Public Information">
+                        <span>IN · MoD / DRDO</span>
+                    </div>
+                    <div class="profile" aria-label="Swadeshi Asthra emblem">SA</div>
+                </div>
+            </header>
+
+
+            <section class="content">
+
+                <!-- DASHBOARD PAGE -->
+                <div class="page active" id="dashboard">
+
+                    <div class="welcome">
+                        <div class="welcome-copy">
+                            <span class="hud-tag">ATMANIRBHAR BHARAT IN DEFENCE</span>
+                            <h1>Swadeshi Asthra Command Overview</h1>
+                            <p>
+                                Explore India's evolving defence architecture across indigenous platforms,
+                                strategic joint ventures, and frontline inducted systems curated from
+                                unclassified DRDO and Ministry of Defence public records.
+                            </p>
+                        </div>
+
+                        <div class="readiness-panel">
+                            <div class="readiness-label">PORTAL INDIGENISATION RATIO</div>
+                            <div class="readiness-value" id="indigenisation-percent">0%</div>
+                            <div class="readiness-sub" id="indigenisation-summary">Made in India &amp; JV share</div>
+                            <div class="readiness-track" aria-hidden="true">
+                                <div class="readiness-fill" id="indigenisation-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="section-heading">Live Inventory Telemetry</h3>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <p>Small Arms</p>
+                                <span class="stat-code">SYS-SA</span>
+                            </div>
+                            <h2 id="small-count">0</h2>
+                            <span>Catalogued infantry platforms</span>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <p>Armoured Vehicles</p>
+                                <span class="stat-code">SYS-AV</span>
+                            </div>
+                            <h2 id="armoured-count">0</h2>
+                            <span>MBTs, ICVs &amp; SPH artillery</span>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <p>Missile Systems</p>
+                                <span class="stat-code">SYS-MS</span>
+                            </div>
+                            <h2 id="missile-count">0</h2>
+                            <span>Ballistic, cruise, ATGM &amp; BVRAAM</span>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <p>Air Defence &amp; C-UAS</p>
+                                <span class="stat-code">SYS-AD</span>
+                            </div>
+                            <h2 id="air-defence-count">0</h2>
+                            <span>SAM batteries, MANPADS &amp; D4</span>
+                        </div>
+
+                        <div class="stat-card stat-card-accent">
+                            <div class="stat-header">
+                                <p>Made in India</p>
+                                <span class="stat-code">IDDM / JV</span>
+                            </div>
+                            <h2 id="indigenous-count">0</h2>
+                            <span id="indigenous-breakdown">Indigenous &amp; Joint Venture systems</span>
+                        </div>
+                    </div>
+
+                    <!-- INDIGENOUS DEFENCE GROWTH & DRDO MILESTONES -->
+                    <h3 class="section-heading">Indigenous Defence Growth &amp; DRDO Milestones</h3>
+
+                    <div class="growth-milestones-grid">
+
+                        <div class="growth-panel">
+                            <div class="panel-header">
+                                <div>
+                                    <span class="panel-kicker">STRATEGIC SELF-RELIANCE</span>
+                                    <h4>Shift Toward Atmanirbhar Defence</h4>
+                                </div>
+                                <span class="panel-pill">MoD / DAP 2020</span>
+                            </div>
+
+                            <div class="growth-metrics">
+                                <div class="growth-metric-card">
+                                    <span class="metric-tag">POLICY PRIORITY</span>
+                                    <strong>Buy (Indian-IDDM)</strong>
+                                    <p>Defence Acquisition Procedure 2020 places Indigenously Designed, Developed and Manufactured systems at the top of capital procurement.</p>
+                                </div>
+                                <div class="growth-metric-card">
+                                    <span class="metric-tag">R&amp;D NETWORK</span>
+                                    <strong>DRDO &amp; DPSU Core</strong>
+                                    <p>Over 40 DRDO laboratories partner with HAL, BEL, BDL, AVNL, and private industry (L&amp;T, Lokesh) to scale domestic production.</p>
+                                </div>
+                                <div class="growth-metric-card">
+                                    <span class="metric-tag">IMPORT SUBSTITUTION</span>
+                                    <strong>Positive Indigenisation Lists</strong>
+                                    <p>Phased MoD lists reserve hundreds of subsystems, munitions, and major platforms exclusively for domestic Indian manufacturing.</p>
+                                </div>
+                            </div>
+
+                            <div class="origin-mix-box">
+                                <div class="origin-mix-head">
+                                    <span>Catalog Origin Composition</span>
+                                    <span id="origin-mix-legend" class="origin-mix-legend">Loading...</span>
+                                </div>
+                                <div class="origin-mix-bar" id="origin-mix-bar" role="img" aria-label="Breakdown of Indigenous, Joint Venture, and Imported systems"></div>
+                            </div>
+                        </div>
+
+                        <div class="milestones-panel">
+                            <div class="panel-header">
+                                <div>
+                                    <span class="panel-kicker">HISTORICAL TRAJECTORY</span>
+                                    <h4>DRDO &amp; Indigenisation Timeline</h4>
+                                </div>
+                                <span class="panel-pill panel-pill-gold">1958 — PRESENT</span>
+                            </div>
+
+                            <ol class="milestones-timeline">
+                                <li class="milestone-item">
+                                    <span class="milestone-year">1958</span>
+                                    <div class="milestone-body">
+                                        <h5>DRDO Established</h5>
+                                        <p>Formed by merging Technical Development Establishments and the Defence Science Organisation to anchor national defence R&amp;D.</p>
+                                    </div>
+                                </li>
+                                <li class="milestone-item">
+                                    <span class="milestone-year">1983</span>
+                                    <div class="milestone-body">
+                                        <h5>IGMDP Initiated</h5>
+                                        <p>Integrated Guided Missile Development Programme launched under Dr. A.P.J. Abdul Kalam, yielding Akash, Agni, Prithvi, and Nag lineages.</p>
+                                    </div>
+                                </li>
+                                <li class="milestone-item">
+                                    <span class="milestone-year">1998–2001</span>
+                                    <div class="milestone-body">
+                                        <h5>BrahMos JV &amp; Tejas First Flight</h5>
+                                        <p>India-Russia BrahMos Aerospace formed for supersonic cruise missiles alongside LCA Tejas technology demonstrator maiden flight.</p>
+                                    </div>
+                                </li>
+                                <li class="milestone-item">
+                                    <span class="milestone-year">2015–2020</span>
+                                    <div class="milestone-body">
+                                        <h5>Make in India &amp; DAP 2020</h5>
+                                        <p>Institutional reforms expanded private-sector defence participation, domestic artillery assembly (K9 Vajra-T), and JV small arms (AK-203).</p>
+                                    </div>
+                                </li>
+                                <li class="milestone-item">
+                                    <span class="milestone-year">2021–Present</span>
+                                    <div class="milestone-body">
+                                        <h5>Next-Gen Operational Induction</h5>
+                                        <p>Arjun Mk-1A MBT orders, indigenous ASMI 9mm SMG induction, Astra BVRAAM deployment, and canisterised Agni-P flight trials.</p>
+                                    </div>
+                                </li>
+                            </ol>
+                        </div>
+
+                    </div>
+
+                    <h3 class="section-heading">Explore Sectors</h3>
+
+                    <div class="category-grid">
+                        <div class="category-card" role="button" tabindex="0" data-nav-target="small-arms">
+                            <span class="cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="8"/>
+                                    <circle cx="12" cy="12" r="2.5"/>
+                                    <path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>
+                                </svg>
+                            </span>
+                            <h3>Small Arms</h3>
+                            <p>Assault rifles and submachine guns in Indian service</p>
+                        </div>
+
+                        <div class="category-card" role="button" tabindex="0" data-nav-target="armoured">
+                            <span class="cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 14h18l-2-4H7l-4 4z"/>
+                                    <rect x="2" y="14" width="20" height="5" rx="2.5"/>
+                                    <path d="M13 10V7h7"/>
+                                </svg>
+                            </span>
+                            <h3>Armoured Vehicles</h3>
+                            <p>Main battle tanks, ICVs, and self-propelled artillery</p>
+                        </div>
+
+                        <div class="category-card" role="button" tabindex="0" data-nav-target="missiles">
+                            <span class="cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14.5 3.5c3.5.5 5.5 2.5 6 6-2 3-5.5 6.5-9.5 8.5l-4.5-4.5c2-4 5.5-7.5 8-10z"/>
+                                    <circle cx="15" cy="9" r="1.3"/>
+                                </svg>
+                            </span>
+                            <h3>Missiles</h3>
+                            <p>Ballistic, supersonic/subsonic cruise, ATGM &amp; BVRAAM</p>
+                        </div>
+
+                        <div class="category-card" role="button" tabindex="0" data-nav-target="air-defence">
+                            <span class="cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                    <path d="M12 8v4l2.5 2.5"/>
+                                </svg>
+                            </span>
+                            <h3>Air Defence &amp; C-UAS</h3>
+                            <p>SAM shields, VSHORADS MANPADS &amp; anti-drone systems</p>
+                        </div>
+
+                        <div class="category-card" role="button" tabindex="0" data-nav-target="indigenous">
+                            <span class="cat-icon cat-icon-gold" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 2l2.9 5.8L21 8.8l-4.5 4.4 1.1 6.3L12 16.5l-5.6 3 1.1-6.3L3 8.8l6.1-1L12 2z"/>
+                                </svg>
+                            </span>
+                            <h3>Made in India</h3>
+                            <p>Indigenous DRDO systems &amp; domestic joint ventures</p>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <h3>About Swadeshi Asthra</h3>
+                        <p>
+                            Swadeshi Asthra organizes unclassified, publicly documented information on
+                            Indian defence equipment in a unified tactical interface. Browse by category or origin,
+                            filter instantly by platform name, origin, or developer agency (DRDO, HAL, BEL, AVNL, L&amp;T),
+                            and select 2–3 platforms using <strong>Compare</strong> to inspect specifications side by side.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- EQUIPMENT PAGES -->
+                <div class="page" id="small-arms">
+                    <div class="page-header-row">
+                        <div>
+                            <span class="hud-kicker">SECTOR // INFANTRY FIREARMS</span>
+                            <h1>Small Arms</h1>
+                            <p class="page-description">Publicly documented assault rifles and submachine guns fielded by Indian forces.</p>
+                        </div>
+                    </div>
+                    <div class="equipment-grid" id="small-arms-list"></div>
+                </div>
+
+                <div class="page" id="armoured">
+                    <div class="page-header-row">
+                        <div>
+                            <span class="hud-kicker">SECTOR // MECHANIZED &amp; ARTILLERY</span>
+                            <h1>Armoured Vehicles</h1>
+                            <p class="page-description">Publicly documented main battle tanks, infantry combat vehicles, and self-propelled howitzers.</p>
+                        </div>
+                    </div>
+                    <div class="equipment-grid" id="armoured-list"></div>
+                </div>
+
+                <div class="page" id="missiles">
+                    <div class="page-header-row">
+                        <div>
+                            <span class="hud-kicker">SECTOR // TACTICAL &amp; STRATEGIC</span>
+                            <h1>Missile Systems</h1>
+                            <p class="page-description">Publicly documented ballistic, cruise, anti-radiation, anti-tank, anti-ship, and air-to-air missiles.</p>
+                        </div>
+                    </div>
+                    <div class="equipment-grid" id="missiles-list"></div>
+                </div>
+
+                <div class="page" id="air-defence">
+                    <div class="page-header-row">
+                        <div>
+                            <span class="hud-kicker">SECTOR // INTEGRATED AIR DEFENCE &amp; COUNTER-UAS</span>
+                            <h1>Air Defence &amp; Counter-UAS</h1>
+                            <p class="page-description">Publicly documented surface-to-air missile batteries, VSHORADS MANPADS, and anti-drone architectures.</p>
+                        </div>
+                    </div>
+                    <div class="equipment-grid" id="air-defence-list"></div>
+                </div>
+
+                <div class="page" id="indigenous">
+                    <div class="page-header-row">
+                        <div>
+                            <span class="hud-kicker">ATMANIRBHAR BHARAT // DOMESTIC PRODUCTION</span>
+                            <h1>Made in India</h1>
+                            <p class="page-description">Indigenous DRDO/Indian-developed systems and domestic Joint Venture / licensed manufacturing platforms.</p>
+                        </div>
+                    </div>
+                    <div class="equipment-grid" id="indigenous-list"></div>
+                </div>
+
+                <div class="page" id="imported">
+                    <div class="page-header-row">
+                        <div>
+                            <span class="hud-kicker">GLOBAL PROCUREMENT // FOREIGN ORIGIN</span>
+                            <h1>Imported Equipment</h1>
+                            <p class="page-description">Foreign-origin systems inducted to meet specialized operational requirements.</p>
+                        </div>
+                    </div>
+                    <div class="equipment-grid" id="imported-list"></div>
+                </div>
+
+            </section>
+
+            <footer>
+                <p><strong>Swadeshi Asthra</strong> | Indian Defence Command-Center &amp; Indigenisation Portal</p>
+                <small>Information is compiled strictly from publicly available, unclassified DRDO and Ministry of Defence sources for educational reference.</small>
+            </footer>
+
+        </main>
+    </div>
+
+    <!-- FLOATING COMPARISON TRAY -->
+    <div class="compare-tray" id="compare-tray" aria-live="polite" hidden>
+        <div class="compare-tray-info">
+            <span class="compare-tray-title">SYSTEM COMPARISON</span>
+            <span class="compare-tray-hint" id="compare-tray-hint">Select 2–3 platforms to compare</span>
+        </div>
+        <div class="compare-tray-chips" id="compare-tray-chips"></div>
+        <div class="compare-tray-actions">
+            <button type="button" class="btn-ghost" id="compare-clear-btn">Clear</button>
+            <button type="button" class="btn-primary" id="compare-open-btn" disabled>Compare (0)</button>
+        </div>
+    </div>
+
+    <!-- COMPARISON MODAL -->
+    <div class="modal-backdrop" id="compare-modal" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title" hidden>
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <div>
+                    <span class="hud-kicker">TACTICAL MATRIX // SIDE-BY-SIDE</span>
+                    <h2 id="compare-modal-title">Equipment Comparison</h2>
+                </div>
+                <button type="button" class="modal-close-btn" id="compare-close-btn" aria-label="Close comparison modal">&times;</button>
+            </div>
+            <div class="modal-body" id="compare-modal-body"></div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTICE -->
+    <div class="toast-notice" id="toast-notice" role="status" aria-live="polite" hidden></div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

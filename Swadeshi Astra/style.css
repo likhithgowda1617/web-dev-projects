@@ -87,17 +87,28 @@ body {
 }
 
 .logo-emblem {
-    width: 40px;
-    height: 40px;
-    border-radius: 10px;
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, rgba(52, 211, 153, 0.18), rgba(245, 158, 11, 0.12));
-    border: 1px solid var(--border-hud);
-    color: var(--accent-emerald);
-    box-shadow: 0 0 16px rgba(52, 211, 153, 0.16);
+    background: #060b14;
+    border: 1px solid var(--border-hud-strong);
+    box-shadow: 0 0 18px rgba(52, 211, 153, 0.24);
+    overflow: hidden;
     flex-shrink: 0;
+}
+
+.logo-img,
+.profile-img,
+.welcome-crest-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    image-rendering: -webkit-optimize-contrast;
+    filter: contrast(1.06) brightness(1.06);
 }
 
 .logo-text {
@@ -330,18 +341,17 @@ body {
 }
 
 .profile {
-    width: 38px;
-    height: 38px;
+    width: 42px;
+    height: 42px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, rgba(52, 211, 153, 0.22), rgba(245, 158, 11, 0.16));
-    color: var(--accent-emerald);
-    border: 1px solid var(--border-hud);
+    background: #060b14;
+    border: 1px solid var(--border-hud-strong);
     border-radius: 50%;
-    font-family: var(--font-mono);
-    font-size: 13px;
-    font-weight: 700;
+    overflow: hidden;
+    flex-shrink: 0;
+    box-shadow: 0 0 12px rgba(52, 211, 153, 0.18);
 }
 
 /* =========================================================
@@ -375,8 +385,28 @@ body {
     pointer-events: none;
 }
 
+.welcome-brand {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    position: relative;
+    z-index: 1;
+}
+
+.welcome-crest {
+    width: 118px;
+    height: 118px;
+    border-radius: 16px;
+    background: #050a12;
+    border: 1px solid var(--border-hud-strong);
+    box-shadow: 0 0 28px rgba(52, 211, 153, 0.2), inset 0 0 14px rgba(52, 211, 153, 0.08);
+    padding: 4px;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
 .welcome-copy {
-    max-width: 680px;
+    max-width: 560px;
     position: relative;
     z-index: 1;
 }
@@ -1524,6 +1554,12 @@ footer small {
         align-items: stretch;
     }
 
+    .welcome-brand {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
     .readiness-panel {
         min-width: 0;
     }
@@ -1535,8 +1571,18 @@ footer small {
 
 @media (max-width: 650px) {
     .sidebar {
-        width: 68px;
+        width: 72px;
         padding: 18px 8px;
+    }
+
+    .logo-emblem {
+        width: 48px;
+        height: 48px;
+    }
+
+    .welcome-crest {
+        width: 96px;
+        height: 96px;
     }
 
     .logo {
